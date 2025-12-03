@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2. Contador de Clics</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+          Cantarell, Noto Sans, Helvetica, Arial;
+        margin: 0;
+        background: #000958;
+        color: #e2e8f0;
+      }
+      header {
+        padding: 1.5rem 1rem;
+        background: #001a46;
+        border-bottom: 1px solid #334155;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.5rem;
+      }
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 1.5rem 1rem;
+        display: grid;
+        gap: 1rem;
+      }
+      a.back {
+        color: #93c5fd;
+        text-decoration: none;
+      }
+      .card {
+        background: #0b1220;
+        border: 1px solid #334155;
+        border-radius: 16px;
+        padding: 1rem;
+      }
+      button {
+        padding: 0.6rem 0.9rem;
+        border-radius: 10px;
+        border: 1px solid #334155;
+        background: #111827;
+        color: #e2e8f0;
+        cursor: pointer;
+      }
+      button:hover {
+        border-color: #60a5fa;
+      }
+      input,
+      textarea,
+      select {
+        background: #0b1220;
+        color: #e2e8f0;
+        border: 1px solid #334155;
+        border-radius: 10px;
+        padding: 0.6rem 0.7rem;
+        width: 100%;
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      .row {
+        display: flex;
+        gap: 0.6rem;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .muted {
+        opacity: 0.8;
+        font-size: 0.95rem;
+      }
+      .result {
+        padding: 0.6rem 0.7rem;
+        background: #0b1220;
+        border: 1px solid #334155;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="back" href="index.html">← Volver al índice</a>
+      <h1>2. Contador de Clics</h1>
+    </header>
+    <main>
+      <section class="card">
+        <p class="muted">
+          Cada clic incrementa el contador y se muestra en pantalla.
+        </p>
+      </section>
+      <section class="card">
+        <div class="row">
+          <button id="countBtn">Contar clics</button>
+          <button id="resetBtn" title="Poner a cero">Reiniciar</button>
+          <div class="result">Clics: <span id="count">0</span></div>
+        </div>
+      </section>
+    </main>
+    <script src="js_ejercicio2.js"></script>
+  </body>
+</html>

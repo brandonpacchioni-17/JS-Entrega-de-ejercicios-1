@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>8. Contador de Palabras y Caracteres</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+          Cantarell, Noto Sans, Helvetica, Arial;
+        margin: 0;
+        background: #000958;
+        color: #e2e8f0;
+      }
+      header {
+        padding: 1.5rem 1rem;
+        background: #001a46;
+        border-bottom: 1px solid #334155;
+      }
+      h1 {
+        margin: 0;
+        font-size: 1.5rem;
+      }
+      main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 1.5rem 1rem;
+        display: grid;
+        gap: 1rem;
+      }
+      a.back {
+        color: #93c5fd;
+        text-decoration: none;
+      }
+      .card {
+        background: #0b1220;
+        border: 1px solid #334155;
+        border-radius: 16px;
+        padding: 1rem;
+      }
+      button {
+        padding: 0.6rem 0.9rem;
+        border-radius: 10px;
+        border: 1px solid #334155;
+        background: #111827;
+        color: #e2e8f0;
+        cursor: pointer;
+      }
+      button:hover {
+        border-color: #60a5fa;
+      }
+      input,
+      textarea,
+      select {
+        background: #0b1220;
+        color: #e2e8f0;
+        border: 1px solid #334155;
+        border-radius: 10px;
+        padding: 0.6rem 0.7rem;
+        width: 100%;
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      .row {
+        display: flex;
+        gap: 0.6rem;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .muted {
+        opacity: 0.8;
+        font-size: 0.95rem;
+      }
+      .result {
+        padding: 0.6rem 0.7rem;
+        background: #0b1220;
+        border: 1px solid #334155;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a class="back" href="index.html">← Volver al índice</a>
+      <h1>8. Contador de Palabras y Caracteres</h1>
+    </header>
+    <main>
+      <section class="card">
+        <p class="muted">
+          Cuenta palabras y caracteres (excluye espacios y saltos de línea) en
+          tiempo real.
+        </p>
+      </section>
+      <section class="card">
+        <textarea
+          id="text"
+          rows="6"
+          placeholder="Escribe tu párrafo aquí..."
+        ></textarea>
+      </section>
+      <section class="card">
+        <div class="row">
+          <div class="result">Palabras: <span id="words">0</span></div>
+          <div class="result">
+            Caracteres (sin espacios): <span id="chars">0</span>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="js_ejercicio8.js"></script>
+  </body>
+</html>
